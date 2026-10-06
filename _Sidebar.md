@@ -1,0 +1,12 @@
+[首页](https://github.com/ghj123h/xrbridge-rating/wiki)
+
+- [网站介绍与使用指南](https://github.com/ghj123h/xrbridge-rating/wiki/%E7%BD%91%E7%AB%99%E4%BB%8B%E7%BB%8D%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+- [哪些比赛和对局计入等级分](https://github.com/ghj123h/xrbridge-rating/wiki/%E5%93%AA%E4%BA%9B%E6%AF%94%E8%B5%9B%E5%92%8C%E5%AF%B9%E5%B1%80%E8%AE%A1%E5%85%A5%E7%AD%89%E7%BA%A7%E5%88%86)
+- [等级分算法](https://github.com/ghj123h/xrbridge-rating/wiki/%E7%AD%89%E7%BA%A7%E5%88%86%E7%AE%97%E6%B3%95)
+- [每日结算与表现分](https://github.com/ghj123h/xrbridge-rating/wiki/%E6%AF%8F%E6%97%A5%E7%BB%93%E7%AE%97%E4%B8%8E%E8%A1%A8%E7%8E%B0%E5%88%86)
+- [网页等级分与前六场机制](https://github.com/ghj123h/xrbridge-rating/wiki/%E7%BD%91%E9%A1%B5%E7%AD%89%E7%BA%A7%E5%88%86%E4%B8%8E%E5%89%8D%E5%85%AD%E5%9C%BA%E6%9C%BA%E5%88%B6)
+- [暂定成熟与 RD](https://github.com/ghj123h/xrbridge-rating/wiki/%E6%9A%82%E5%AE%9A%E6%88%90%E7%86%9F%E4%B8%8E-RD)
+- [七级分档与用户名颜色](https://github.com/ghj123h/xrbridge-rating/wiki/%E4%B8%83%E7%BA%A7%E5%88%86%E6%A1%A3%E4%B8%8E%E7%94%A8%E6%88%B7%E5%90%8D%E9%A2%9C%E8%89%B2)
+- [排行榜涨跌榜与统计口径](https://github.com/ghj123h/xrbridge-rating/wiki/%E6%8E%92%E8%A1%8C%E6%A6%9C%E6%B6%A8%E8%B7%8C%E6%A6%9C%E4%B8%8E%E7%BB%9F%E8%AE%A1%E5%8F%A3%E5%BE%84)
+- [如何读懂个人页面](https://github.com/ghj123h/xrbridge-rating/wiki/%E5%A6%82%E4%BD%95%E8%AF%BB%E6%87%82%E4%B8%AA%E4%BA%BA%E9%A1%B5%E9%9D%A2)
+- [计算案例与常见问题](https://github.com/ghj123h/xrbridge-rating/wiki/%E8%AE%A1%E7%AE%97%E6%A1%88%E4%BE%8B%E4%B8%8E%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
